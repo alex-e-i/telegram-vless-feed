@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T21:51:24.474351+00:00",
+  "updated_at": "2026-12-27T05:48:09.757361+00:00",
   "channels": {
     "Farah_VPN": {
       "status": "ok",
@@ -17,9 +17,9 @@
   "verification_enabled": true,
   "collected_unique": 278,
   "verification": {
-    "ok": 178,
-    "failed": 31,
-    "unsupported": 69
+    "ok": 181,
+    "failed": 39,
+    "unsupported": 58
   },
-  "published": 178
+  "published": 181
 }
